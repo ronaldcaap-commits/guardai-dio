@@ -1,0 +1,11 @@
+TI
+test_apostrofo (test_app.Verificacao.test_apostrofo) ... ok
+test_ausente (test_app.Verificacao.test_ausente) ... ok
+test_estrutura (test_app.Verificacao.test_estrutura) ... ok
+test_parametro (test_app.Verificacao.test_parametro) ... ok
+test_unicode (test_app.Verificacao.test_unicode) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.038s
+
+OK
